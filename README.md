@@ -66,7 +66,7 @@ python3 -m http.server 8000
 ## 출처
 
 - [Keep Android Open — 반대 캠페인 및 공개서한](https://keepandroidopen.org/)
-- [Google 공식 발표 — 2026년 11월 19일](https://developer.android.com/blog/posts/android-developer-verification-2027)
+- [Google 공식 발표 — 2026년 8월 25일](https://android-developers.googleblog.com/2025/08/elevating-android-security.html)
 - [Android 개발자 인증 공식 안내](https://developer.android.com/developer-verification)
 - [앱 배포자 안내 — 2027년 3월 1일 관련 안내 포함](https://developer.android.com/developer-verification/guides/distributor-resources)
 - [F-Droid](https://f-droid.org/)
